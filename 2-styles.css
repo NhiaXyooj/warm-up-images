@@ -1,0 +1,14 @@
+html{
+    background-image: url(images/2-square-tile.gif);
+    background-position: center center;
+}
+.background-color{
+    background-color: rgb(255, 215, 141);
+    border-left-color: orange;
+    border-left-width: 8px;
+    border-left-style: solid;
+    padding: 15px;
+    border-right-color: orange;
+    border-right-width: 8px;
+    border-right-style: solid;
+}

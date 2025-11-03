@@ -1,0 +1,14 @@
+html{
+    background-color: #eee;
+    background-image: url("images/1-big-viburnum.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.header{
+    background-color: rgba(0, 255, 255, 80%);
+}
+.main{
+    background-color: rgba(245, 245, 220, 80%);
+}
